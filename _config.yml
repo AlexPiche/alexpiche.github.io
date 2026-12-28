@@ -12,7 +12,7 @@ title                    : "Alex Piché"
 title_separator          : "-"
 name                     : &name "Your Name"
 description              : &description "personal description"
-url                      : https://alexpiche.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://alexpiche.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "AlexPiche/alexpiche.github.io"
 
@@ -24,9 +24,9 @@ author:
   avatar           : "bio-photo.jpg"
   name             : "Alex Piché"
   pronouns         : # example: "she/her"  
-  bio              : "Member of Engineering (Reinforcement Learning)"
+  bio              : "Member of Technical Staff"
   location         : "Montréal, Qc"
-  employer         : "Poolside"
+  employer         : "Periodic"
   uri              : # URL
   email            : "alexandrelpiche@gmail.com" 
 

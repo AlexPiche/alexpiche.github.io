@@ -10,4 +10,4 @@ redirect_from:
 {% include base_path %}
 
 
-[CV](http://alexpiche.github.io/files/Piche_Alexandre_CV.pdf)
+[CV](https://alexpiche.com/files/Piche_Alexandre_CV.pdf)
